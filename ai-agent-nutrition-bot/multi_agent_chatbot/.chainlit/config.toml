@@ -1,0 +1,30 @@
+[project]
+# Session timeout in seconds (1 hour)
+session_timeout = 3600
+# User session timeout in seconds (15 days)
+user_session_timeout = 1296000
+cache = false
+allow_origins = ["*"]
+
+[features]
+unsafe_allow_html = false
+latex = false
+
+[UI]
+# Name displayed in the browser tab and chatbot header
+name = "Nutrition Helper"
+
+# Chain of Thought display mode: "hidden", "tool_call", or "full"
+cot = "full"
+
+# Default theme configured to light
+default_theme = "light"
+
+# Default layout
+layout = "wide"
+
+# Static logo URL provided in COURSE_RESOURCES.md
+logo_file_url = "https://static.thenounproject.com/png/3468363-512.png"
+
+[meta]
+generated_by = "2.8.0"
